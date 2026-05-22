@@ -16,3 +16,13 @@ I am a Java Developer and 2D/3D Artist specializing in game modifications, custo
 - Developing weapon modifications and custom combat mechanics.
 - Engineering optimized clients and automation modules.
 - Designing and modeling low-poly assets using Blender and Blockbench.
+
+**Working on?**
+  
+**[PD' Guns]**
+A custom weapon modification built for Fabric 1.21.1. Focuses on an extensive custom arsenal, unique combat mechanics, and dedicated gun benches. All low-poly firearms and melee assets were modeled and animated from scratch. 
+- *Tech Stack:* Java, Fabric API, Blockbench
+
+**[Zenhty Client])**
+A custom performance and automation client designed for competitive environments. Features optimized architecture and specialized PvP modules.
+- *Tech Stack:* Java, Mixins, Gradle
